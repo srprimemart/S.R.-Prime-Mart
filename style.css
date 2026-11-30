@@ -1267,7 +1267,7 @@ textarea.form-control {
         margin: 10vh auto;
     }
 }
-/*/* Mobile - Show Full Banner Image */
+/* Mobile Hero Banner - Show Full Image */
 @media (max-width: 768px) {
     .hero-banner {
         width: 100%;
@@ -1276,9 +1276,10 @@ textarea.form-control {
         min-height: 0 !important;
         max-height: none !important;
         padding: 0 !important;
-        background-size: 100% 100% !important;
-        background-position: center;
-        background-repeat: no-repeat;
+
+        background-size: contain !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        background-color: #ffffff;
     }
-}
 }
