@@ -1267,15 +1267,18 @@ textarea.form-control {
         margin: 10vh auto;
     }
 }
-/* Mobile Hero Banner - Extra Tall */
+/*/* Mobile - Show Full Banner Image */
 @media (max-width: 768px) {
     .hero-banner {
-        height: 85vh !important;
-        min-height: 700px !important;
+        width: 100%;
+        height: auto !important;
+        aspect-ratio: 1248 / 1212;
+        min-height: 0 !important;
         max-height: none !important;
         padding: 0 !important;
-        background-size: cover;
-        background-position: center center;
+        background-size: 100% 100% !important;
+        background-position: center;
         background-repeat: no-repeat;
     }
+}
 }
